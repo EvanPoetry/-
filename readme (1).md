@@ -6,7 +6,7 @@
 
 | 序号 | 文献标题 | 作者 | 文件 |
 | :---: | --- | --- | --- |
-| 1 | Minilateral Cooperation in ASEAN May Help it Overcome Challenges in Multilateralism | Joanne Lin；Laura Lee | [东盟小多边合作或有助于克服多边主义面临的挑战.md]|
+| 1 | Minilateral Cooperation in ASEAN May Help it Overcome Challenges in Multilateralism | Joanne Lin；Laura Lee | [东盟小多边合作或有助于克服多边主义面临的挑战.md]|（https://github.com/EvanPoetry/-/blob/main/东盟小多边合作或有助于克服多边主义面临的挑战.md#东盟小多边合作或有助于克服多边主义面临的挑战）
 | 2 | South Asia’s Regional Integration: Lessons from Southeast Asia | Jayant Menon | [南亚区域一体化：东南亚的经验启示.md](https://www.google.com/search?q=.%2F2-%E5%8D%97%E4%BA%9A%E5%8C%BA%E5%9F%9F%E4%B8%80%E4%BD%93%E5%8C%96%EF%BC%9A%E4%B8%9C%E5%8D%97%E4%BA%9A%E7%9A%84%E7%BB%8F%E9%AA%8C%E5%90%AF%E7%A4%BA.md) |
 
 ## 文献来源
