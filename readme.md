@@ -1,40 +1,35 @@
-# 开源创新理论与实践论文翻译
+开源创新理论与实践论文翻译
 
-本仓库用于提交《开源创新理论与实践》课程作业，收录两篇围绕区域多边合作、开放的区域主义与制度创新的外文文献中文译文及英文原文。
+本仓库用于提交《开源创新理论与实践》课程作业，收录两篇与区域多边合作、开放的区域主义及制度创新相关的外文文献中文翻译与英文原文。
 
-## 提交文件
+提交文件
 
-| 序号 | 文献标题 | 作者 | 译文文件 | 英文原文 |
-| :---: | --- | --- | --- | --- |
-| 1 | Minilateral Cooperation in ASEAN May Help it Overcome Challenges in Multilateralism | Joanne Lin; Laura Lee | [东盟小多边合作或有助于克服多边主义面临的挑战.md] （https://github.com/EvanPoetry/-/blob/main/东盟小多边合作或有助于克服多边主义面临的挑战.md）| [ISEAS\_Perspective\_2023\_16.pdf](https://www.google.com/search?q=.%2FISEAS_Perspective_2023_16.pdf) |
-| 2 | South Asia’s Regional Integration: Lessons from Southeast Asia | Jayant Menon | [南亚区域一体化：东南亚的经验启示.md] | [ISEAS\_Perspective\_2025\_36.pdf](https://www.google.com/search?q=.%2FISEAS_Perspective_2025_36.pdf) |
+序号	文献标题	作者	文件
+1	Minilateral Cooperation in ASEAN May Help it Overcome Challenges in Multilateralism	Joanne Lin；Laura Lee	1-东盟小多边合作或有助于克服多边主义面临的挑战.md
+2	South Asia’s Regional Integration: Lessons from Southeast Asia	Jayant Menon	2-南亚区域一体化：东南亚的经验启示.md
+文献来源
 
-## 文献来源
+1. Minilateral Cooperation in ASEAN May Help it Overcome Challenges in Multilateralism
 
-### 1. Minilateral Cooperation in ASEAN May Help it Overcome Challenges in Multilateralism
+作者：Joanne Lin；Laura Lee
+出版机构：ISEAS – Yusof Ishak Institute（尤索夫·伊萨东南亚研究院）
+刊物与期号：ISEAS Perspective, 2023 No. 16（ISSN 2335-6677）
+年份：2023（2023 年 3 月 8 日）
+原文 PDF：ISEAS_Perspective_2023_16.pdf
+2. South Asia’s Regional Integration: Lessons from Southeast Asia
 
-- **作者**：Joanne Lin; Laura Lee
-- **出版机构**：ISEAS – Yusof Ishak Institute（尤索夫·伊萨东南亚研究院）
-- **刊物 / 期号**：*ISEAS Perspective*, 2023 No. 16（ISSN 2335-6677）
-- **发布日期**：2023 年 3 月 8 日
-- **中文译名**：《东盟小多边合作或有助于克服多边主义面临的挑战》
-
-### 2. South Asia’s Regional Integration: Lessons from Southeast Asia
-
-- **作者**：Jayant Menon
-- **出版机构**：ISEAS – Yusof Ishak Institute（尤索夫·伊萨东南亚研究院）
-- **刊物 / 期号**：*ISEAS Perspective*, 2025 No. 36（ISSN 2335-6677）
-- **发布日期**：2025 年 5 月 19 日
-- **中文译名**：《南亚区域一体化：东南亚的经验启示》
-
-## 其他提交材料
+作者：Jayant Menon
+出版机构：ISEAS – Yusof Ishak Institute（尤索夫·伊萨东南亚研究院）
+刊物与期号：ISEAS Perspective, 2025 No. 36（ISSN 2335-6677）
+年份：2025（2025 年 5 月 19 日）
+原文 PDF：ISEAS_Perspective_2025_36.pdf
 课程作业信息
 
 课程名称：开源创新理论与实践
-提交人：胥诗
-
-GitHub 账号：https://github.com/EvanPoetry
-
-提交日期：2026 年 12 月 24 日
-
+提交人：[请填写你的姓名]
+GitHub 账号：[请填写你的 GitHub 主页链接]
+提交日期：2026 年 12 月 27 日
 说明：本仓库中的翻译内容仅用于课程学习与作业提交。原文版权归原作者及相应出版方所有，翻译内容应结合原文使用，并保留原文出处与来源链接。
+仓库链接
+
+[请填写你的 GitHub 仓库链接]
